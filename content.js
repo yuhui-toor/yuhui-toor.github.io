@@ -8,7 +8,7 @@ const portfolio = {
   status: "持续充电中",
   location: "中国 · 河南",
   email: "3445326816@qq.com",
-  github: "https://yuhui-toor.github.io",
+  github: "https://github.com/yuhui-toor",
   csdn: "https://www.csdn.net/",
   gitee: "https://gitee.com/",
   resumeUrl: "",
